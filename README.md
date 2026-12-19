@@ -1,37 +1,46 @@
 # Akshay G — Cybersecurity Portfolio
 
-Personal cybersecurity portfolio showcasing projects, verified certifications, technical skills, and an interactive terminal-style HUD interface.
+Interactive personal cybersecurity portfolio showcasing **6 open-source repositories** (with **4 live web demos**), **5 active security labs**, **verified certifications**, **interactive motion slides**, a **unified 12-column Bento showcase**, and a **terminal-style HUD shell**.
 
-**Live Site:** [akshaygadadharan.github.io](https://akshaygadadharan.github.io/)
+**Live Site:** [akshaygadadharan.github.io/portfolio](https://akshaygadadharan.github.io/portfolio/)
 
-## About
+---
 
-Computer Engineering student and aspiring cybersecurity professional focused on **Ethical Hacking**, **SOC Analysis**, **Networking**, **Python**, and **AI/LLM Security**.
+## Key Features
 
-## Featured Projects
+- **Interactive Motion Slides Showcase (`#highlights`)** — 5-slide flagship carousel with keyboard navigation (`ArrowLeft`/`ArrowRight`), touch swipe, tab selectors, progress indicator, optional auto-play, and `prefers-reduced-motion` support
+- **Unified 12-Column Responsive Bento Grid (`#projects`)** — Gapless desktop (`1+2+2+3+3`), tablet 2-col, and mobile 1-col layout with dynamic row balancing across category filters
+- **4 HUD Color Themes** — `SOLAR` (light), `CYAN`, `MATRIX`, and `RED` dark modes with semantic high-contrast surfaces
+- **Interactive Terminal Shell (`>_ SHELL`)** — Built-in command console (`help`, `whoami`, `skills`, `projects`, `certs`, `roadmap`, `theme`, `boot`, `contact`, `clear`)
+- **100% Self-Contained Single-File Build** — Embedded base64 PNGs for both verified certificates and stylized 3D character renders (`docs/index.html` and `portfolio.html`) — works seamlessly on GitHub Pages, Netlify Drop, or offline
 
-- **Network Security Scanner (PortWatch)** — *Completed*  
-  Local TCP reconnaissance and port-scanning workbench built with Python.  
-  [Live Demo](https://akshaygadadharan.github.io/portwatch/) · [GitHub](https://github.com/akshaygadadharan/portwatch)
+---
 
-- **Simple Car Game** — *Completed*  
-  Interactive car game built to practice programming logic, game loops, and Git/GitHub workflows.  
-  [GitHub](https://github.com/akshaygadadharan/simple-car-game)
+## Featured Open-Source Projects
 
-- **Upcoming Labs (In Progress):** SOC Home Lab, Python Log Analyzer, Web Security Lab, and LLM Security Lab.
+| Project | Stack | Status | Links |
+| :--- | :--- | :--- | :--- |
+| **AI SOC Triage Engine** | Python 3.10+, Wazuh, Suricata, Sysmon, DFIR-IRIS, MITRE ATLAS | Flagship • Open Source | [GitHub](https://github.com/akshaygadadharan/ai-soc-triage-engine) |
+| **PortWatch v5.2** | Python `asyncio`, Node.js, TLS Audit, MITRE ATT&CK, SQLite3 | Completed • Live App | [Live Demo](https://akshaygadadharan.github.io/portwatch/) · [GitHub](https://github.com/akshaygadadharan/portwatch) |
+| **Credit Card Fraud Detection (AegisCard v3)** | Python ML, SQLite3, Vanilla JS, HMAC-SHA256, 3D Card UI | Completed • Live App | [Live Demo](https://akshaygadadharan.github.io/credit-card-fraud-detection/) · [GitHub](https://github.com/akshaygadadharan/credit-card-fraud-detection) |
+| **Smart AI Resume Analyzer** | HTML5, Vanilla JS, BM25 Engine, PDF/DOCX Parsing | Completed • Live App | [Live Demo](https://akshaygadadharan.github.io/smart-ai-resume-analyzer/) · [GitHub](https://github.com/akshaygadadharan/smart-ai-resume-analyzer) |
+| **ROOST Interactive Showcase** | HTML5, CSS3, Vanilla JS, Kinetic UI | Completed • Live App | [Live Demo](https://akshaygadadharan.github.io/roost/) · [GitHub](https://github.com/akshaygadadharan/roost) |
+| **Simple Car Game** | Core Programming, Game Loop, Git/GitHub | Completed | [GitHub](https://github.com/akshaygadadharan/simple-car-game) |
 
-## Certifications
+*Active Labs (In Progress):* Network Security Scanner, SOC Home Lab, Python Log Analyzer, Web Security Lab, and LLM Security Lab.
 
-- **Ethical Hacker** — Cisco Networking Academy (March 2026)
-- **Certified LLM Security Expert (CLLMSE)** — Red Team Leaders (August 2026)
+---
 
-## Highlights
+## Verified Certifications
 
-- **Interactive Terminal Shell** with commands (`whoami`, `skills`, `projects`, `certs`, `roadmap`, `contact`, `theme`)
-- **Single-File Static Build** (`docs/index.html`) deployed via GitHub Pages from the `main` branch
+- **Certified Ethical Hacker in Cisco Networking** — Cisco Networking Academy (20 Mar 2026)
+- **Certified LLM Security Expert (CLLMSE)** — Red Team Leaders (23 Aug 2026)
+
+---
 
 ## Connect
 
+- **Portfolio:** [akshaygadadharan.github.io/portfolio](https://akshaygadadharan.github.io/portfolio/)
 - **GitHub:** [github.com/akshaygadadharan](https://github.com/akshaygadadharan)
 - **LinkedIn:** [linkedin.com/in/akshay-gadadharan](https://www.linkedin.com/in/akshay-gadadharan)
-- **Email:** akshaygadadharan2@gmail.com
+- **Email:** [akshaygadadharan2@gmail.com](mailto:akshaygadadharan2@gmail.com)
