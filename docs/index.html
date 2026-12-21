@@ -4835,8 +4835,8 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
               <span class="kpi-label">Hands-On Lab Focus &bull; 2 Verified Certs</span>
             </div>
             <div class="kpi-box kpi-box--orange">
-              <span class="kpi-num" id="kpiCounterAlt">11</span>
-              <span class="kpi-label">Total Builds &bull; 6 Live Repos</span>
+              <span class="kpi-num" id="kpiCounterAlt">12</span>
+              <span class="kpi-label">Total Builds &bull; 7 Live Repos</span>
             </div>
           </div>
 
@@ -4875,7 +4875,7 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
               </svg>
               <div class="radar-metrics">
                 <span class="radar-title">SOC TELEMETRY // ACTIVE</span>
-                <span class="radar-sub">2 Verified Certs &bull; 11 Builds &amp; Labs</span>
+                <span class="radar-sub">2 Verified Certs &bull; 12 Builds &amp; Labs</span>
                 <span class="radar-ok" id="telemetryLine">[OK] TLS 1.3 HANDSHAKE // LAB_ENV: AUTHORIZED</span>
               </div>
             </div>
@@ -5695,7 +5695,7 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
             </p>
           </div>
           <div class="projects-kpi-strip" aria-label="Project Summary Metrics">
-            <span class="proj-kpi-chip proj-kpi-chip--accent">06 OPEN-SOURCE REPOS</span>
+            <span class="proj-kpi-chip proj-kpi-chip--accent">07 OPEN-SOURCE REPOS</span>
             <span class="proj-kpi-chip"><span class="live-dot-inline" aria-hidden="true"></span>04 LIVE WEB DEMOS</span>
             <span class="proj-kpi-chip">05 LAB TRACKS</span>
           </div>
@@ -5704,26 +5704,83 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
         <div class="filter-controls-row reveal">
           <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
             <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all">All Projects</button>
-            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="live">Live Repos (6)</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="live">Live Repos (7)</button>
             <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="soc">SOC &amp; Logs</button>
             <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="ai">AI / LLM Security</button>
             <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="networking">Networking &amp; Recon</button>
             <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="web">Web &amp; Security</button>
             <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="dev">Dev &amp; Interactive</button>
           </div>
-          <p class="project-count mono" id="projectCount">Showing 11 of 11 projects</p>
+          <p class="project-count mono" id="projectCount">Showing 12 of 12 projects</p>
         </div>
 
-        <!-- Unified 12-Column Responsive Bento Showcase for All 11 Projects -->
+        <!-- Unified 12-Column Responsive Bento Showcase for All 12 Projects -->
         <div class="projects-bento-grid reveal" id="projectsGrid">
-          <!-- Project 01: AI SOC Triage Engine (Flagship 12-Col Featured Split) -->
-          <article class="project-card is-featured" id="proj-ai-soc" data-categories="live soc ai">
+          <!-- Project 01: agent-edr (Flagship 12-Col Featured Split) -->
+          <article class="project-card is-featured" id="proj-agent-edr" data-categories="live ai soc">
+            <div class="project-term-bar" aria-hidden="true">
+              <span class="term-path-group">
+                <span class="term-dots"><span></span><span></span><span></span></span>
+                <span>~/repos/agent-edr</span>
+              </span>
+              <span class="term-idx">01 // FLAGSHIP MCP SECURITY</span>
+            </div>
+            <div class="project-card-inner">
+              <div class="project-body">
+                <div class="project-media" aria-hidden="true">
+                  <div class="project-icon-box">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><circle cx="12" cy="11" r="3"/></svg>
+                  </div>
+                  <span class="badge badge-verified">Flagship &bull; Open Source</span>
+                </div>
+                <h3 class="project-title">agent-edr — MCP Security Proxy</h3>
+                <p class="project-desc">
+                  Zero-dependency MCP (Model Context Protocol) JSON-RPC 2.0 runtime security proxy enforcing least-privilege tool policies, IP-pinned egress, safe <code>shell=False</code> execution, session kill-switches, and tamper-evident HMAC-SHA256 audit logging before agent actions run.
+                </p>
+                <ul class="project-highlights" aria-label="Key capabilities">
+                  <li>Pre-execution interception via <code>policy_engine.py</code> with server-side session binding &amp; kill-switch lockout (<code>-32002</code>).</li>
+                  <li>IP-pinned egress client (TLS SNI preserved, cross-origin secret stripping) &amp; bounded <code>shell=False</code> execution.</li>
+                  <li>Tamper-evident HMAC-SHA256 audit chain with redaction &amp; off-box anchoring (file / HTTPS webhook / TLS syslog).</li>
+                </ul>
+                <ul class="tech-list" aria-label="Technologies used">
+                  <li>Python 3.11+</li>
+                  <li>MCP / JSON-RPC 2.0</li>
+                  <li>Zero Dependencies</li>
+                  <li>HMAC-SHA256</li>
+                  <li>AI Security / EDR</li>
+                </ul>
+                <div class="project-actions">
+                  <a href="https://github.com/akshaygadadharan/agent-edr" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">GitHub Repo &rarr;</a>
+                </div>
+              </div>
+              <div class="project-preview-frame" aria-hidden="true">
+                <div class="preview-header">
+                  <span>AGENT-EDR // MCP PROXY</span>
+                  <span class="preview-tag">KILL-SWITCH &amp; AUDIT</span>
+                </div>
+                <div class="preview-screen">
+                  <div><span class="hl-orange">$ python3 demo_live_hijack.py</span></div>
+                  <div>[POLICY] Evaluating MCP tool call pre-exec</div>
+                  <div>[EGRESS] IP-pinned TLS • auth headers stripped</div>
+                  <div>[LOCKOUT] 2 critical violations -&gt; <span class="hl-amber">ERR -32002</span></div>
+                  <div>[AUDIT] HMAC-SHA256 chain -&gt; <span class="hl-green">VERIFIED</span></div>
+                </div>
+                <div class="preview-footer-bar">
+                  <span>PYTHON STDLIB ONLY</span>
+                  <span>OPEN SOURCE REPO</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02: AI SOC Triage Engine (6-Col Wide Card) -->
+          <article class="project-card is-wide" id="proj-ai-soc" data-categories="live soc ai">
             <div class="project-term-bar" aria-hidden="true">
               <span class="term-path-group">
                 <span class="term-dots"><span></span><span></span><span></span></span>
                 <span>~/repos/ai-soc-triage-engine</span>
               </span>
-              <span class="term-idx">01 // FLAGSHIP OPEN SOURCE</span>
+              <span class="term-idx">02 // OPEN SOURCE</span>
             </div>
             <div class="project-card-inner">
               <div class="project-body">
@@ -5780,7 +5837,7 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
                 <span class="term-dots"><span></span><span></span><span></span></span>
                 <span>~/repos/portwatch</span>
               </span>
-              <span class="term-idx">02 // LIVE WEB APP</span>
+              <span class="term-idx">03 // LIVE WEB APP</span>
             </div>
             <div class="project-card-inner">
               <div class="project-body">
@@ -5830,7 +5887,7 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
                 <span class="term-dots"><span></span><span></span><span></span></span>
                 <span>~/repos/credit-card-fraud-detection</span>
               </span>
-              <span class="term-idx">03 // LIVE WEB APP</span>
+              <span class="term-idx">04 // LIVE WEB APP</span>
             </div>
             <div class="project-card-inner">
               <div class="project-body">
@@ -5880,7 +5937,7 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
                 <span class="term-dots"><span></span><span></span><span></span></span>
                 <span>~/repos/smart-ai-resume-analyzer</span>
               </span>
-              <span class="term-idx">04 // LIVE WEB APP</span>
+              <span class="term-idx">05 // LIVE WEB APP</span>
             </div>
             <div class="project-card-inner">
               <div class="project-body">
@@ -5930,7 +5987,7 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
                 <span class="term-dots"><span></span><span></span><span></span></span>
                 <span>~/repos/roost</span>
               </span>
-              <span class="term-idx">05 // LIVE WEB APP</span>
+              <span class="term-idx">06 // LIVE WEB APP</span>
             </div>
             <div class="project-card-inner">
               <div class="project-body">
@@ -5973,13 +6030,13 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
           </article>
 
           <!-- Project 06: APEX LOOP Racing (4-Col Bento Card) -->
-          <article class="project-card" id="proj-apex-loop" data-categories="live dev">
+          <article class="project-card is-wide" id="proj-apex-loop" data-categories="live dev">
             <div class="project-term-bar" aria-hidden="true">
               <span class="term-path-group">
                 <span class="term-dots"><span></span><span></span><span></span></span>
                 <span>~/repos/apex-loop-racing</span>
               </span>
-              <span class="term-idx">06 // 3D WEBGL RACER</span>
+              <span class="term-idx">07 // 3D WEBGL RACER</span>
             </div>
             <div class="project-card-inner">
               <div class="project-body">
@@ -6024,7 +6081,7 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
                 <span class="term-dots"><span></span><span></span><span></span></span>
                 <span>~/labs/net_scanner.py</span>
               </span>
-              <span class="term-idx">07 // LAB BUILD</span>
+              <span class="term-idx">08 // LAB BUILD</span>
             </div>
             <div class="project-card-inner">
               <div class="project-body">
@@ -6067,7 +6124,7 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
                 <span class="term-dots"><span></span><span></span><span></span></span>
                 <span>~/labs/soc_siem_env</span>
               </span>
-              <span class="term-idx">08 // LAB BUILD</span>
+              <span class="term-idx">09 // LAB BUILD</span>
             </div>
             <div class="project-card-inner">
               <div class="project-body">
@@ -6111,7 +6168,7 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
                 <span class="term-dots"><span></span><span></span><span></span></span>
                 <span>~/labs/log_analyzer.py</span>
               </span>
-              <span class="term-idx">09 // LAB BUILD</span>
+              <span class="term-idx">10 // LAB BUILD</span>
             </div>
             <div class="project-card-inner">
               <div class="project-body">
@@ -6147,13 +6204,13 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
           </article>
 
           <!-- Project 10: Web Security Lab (4-Col Bento Card) -->
-          <article class="project-card" data-categories="web">
+          <article class="project-card is-wide" data-categories="web">
             <div class="project-term-bar" aria-hidden="true">
               <span class="term-path-group">
                 <span class="term-dots"><span></span><span></span><span></span></span>
                 <span>~/labs/web_owasp_lab</span>
               </span>
-              <span class="term-idx">10 // LAB BUILD</span>
+              <span class="term-idx">11 // LAB BUILD</span>
             </div>
             <div class="project-card-inner">
               <div class="project-body">
@@ -6190,13 +6247,13 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
           </article>
 
           <!-- Project 11: LLM Security Lab (4-Col Bento Card) -->
-          <article class="project-card" data-categories="ai">
+          <article class="project-card is-wide" data-categories="ai">
             <div class="project-term-bar" aria-hidden="true">
               <span class="term-path-group">
                 <span class="term-dots"><span></span><span></span><span></span></span>
                 <span>~/labs/llm_redteam_lab</span>
               </span>
-              <span class="term-idx">11 // LAB BUILD</span>
+              <span class="term-idx">12 // LAB BUILD</span>
             </div>
             <div class="project-card-inner">
               <div class="project-body">
@@ -7015,7 +7072,7 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
   }
 
   if (kpiCounterAlt) {
-    const altValues = ['11', '06', '7+1', '02'];
+    const altValues = ['12', '07', '7+1', '02'];
     let altIdx = 0;
     window.setInterval(() => {
       if (!fxEnabled || document.hidden) return;
@@ -7506,6 +7563,20 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
         else c.style.setProperty('--bento-span', '4');
       });
       visibleCards[5].style.setProperty('--tablet-span', '2');
+    } else if (n === 7) {
+      visibleCards[0].classList.add('is-featured');
+      visibleCards.forEach((c, idx) => {
+        c.style.setProperty('--bento-span', idx === 0 ? '12' : '6');
+      });
+    } else if (n === 12) {
+      visibleCards[0].classList.add('is-featured');
+      visibleCards.forEach((c, idx) => {
+        if (idx === 0) c.style.setProperty('--bento-span', '12');
+        else if (idx <= 6) c.style.setProperty('--bento-span', '6');
+        else if (idx <= 9) c.style.setProperty('--bento-span', '4');
+        else c.style.setProperty('--bento-span', '6');
+      });
+      visibleCards[11].style.setProperty('--tablet-span', '2');
     } else if (n === 11) {
       visibleCards[0].classList.add('is-featured');
       visibleCards.forEach((c, idx) => {
@@ -7916,14 +7987,15 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
       document.getElementById('skills')?.scrollIntoView({ behavior: 'smooth' });
     } else if (cmd === 'projects') {
       appendShellLine(
-        'Open-Source GitHub Repositories (6) & Active Labs (5):\n' +
-        '  [01] AI SOC Triage Engine — https://github.com/akshaygadadharan/ai-soc-triage-engine\n' +
-        '  [02] PortWatch v5.2 — https://github.com/akshaygadadharan/portwatch\n' +
-        '  [03] Credit Card Fraud Detection — https://github.com/akshaygadadharan/credit-card-fraud-detection\n' +
-        '  [04] Smart AI Resume Analyzer — https://github.com/akshaygadadharan/smart-ai-resume-analyzer\n' +
-        '  [05] ROOST Showcase — https://github.com/akshaygadadharan/roost\n' +
-        '  [06] APEX LOOP Racing — https://github.com/akshaygadadharan/apex-loop-racing\n' +
-        '  [07-11] Security Labs: Network Scanner, SOC Home Lab, Python Log Analyzer, Web Sec Lab, LLM Sec Lab'
+        'Open-Source GitHub Repositories (7) & Active Labs (5):\n' +
+        '  [01] agent-edr (MCP Security Proxy) — https://github.com/akshaygadadharan/agent-edr\n' +
+        '  [02] AI SOC Triage Engine — https://github.com/akshaygadadharan/ai-soc-triage-engine\n' +
+        '  [03] PortWatch v5.2 — https://github.com/akshaygadadharan/portwatch\n' +
+        '  [04] Credit Card Fraud Detection — https://github.com/akshaygadadharan/credit-card-fraud-detection\n' +
+        '  [05] Smart AI Resume Analyzer — https://github.com/akshaygadadharan/smart-ai-resume-analyzer\n' +
+        '  [06] ROOST Showcase — https://github.com/akshaygadadharan/roost\n' +
+        '  [07] APEX LOOP Racing — https://github.com/akshaygadadharan/apex-loop-racing\n' +
+        '  [08-12] Security Labs: Network Scanner, SOC Home Lab, Python Log Analyzer, Web Sec Lab, LLM Sec Lab'
       );
     } else if (cmd === 'certs') {
       appendShellLine(

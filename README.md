@@ -1,6 +1,6 @@
 # Akshay G — Cybersecurity Portfolio
 
-Interactive personal cybersecurity portfolio showcasing **6 open-source repositories** (with **4 live web demos**), **5 active security labs**, **verified certifications**, **interactive motion slides**, a **unified 12-column Bento showcase**, and a **terminal-style HUD shell**.
+Interactive personal cybersecurity portfolio showcasing **7 open-source repositories** (with **4 live web demos**), **5 active security labs**, **verified certifications**, **interactive motion slides**, a **unified 12-column Bento showcase**, and a **terminal-style HUD shell**.
 
 **Live Site:** [akshaygadadharan.github.io/portfolio](https://akshaygadadharan.github.io/portfolio/)
 
@@ -9,7 +9,7 @@ Interactive personal cybersecurity portfolio showcasing **6 open-source reposito
 ## Key Features
 
 - **Interactive Motion Slides Showcase (`#highlights`)** — 5-slide flagship carousel with keyboard navigation (`ArrowLeft`/`ArrowRight`), touch swipe, tab selectors, progress indicator, optional auto-play, and `prefers-reduced-motion` support
-- **Unified 12-Column Responsive Bento Grid (`#projects`)** — Gapless desktop (`1+2+2+3+3`), tablet 2-col, and mobile 1-col layout with dynamic row balancing across category filters
+- **Unified 12-Column Responsive Bento Grid (`#projects`)** — Gapless desktop (`1+2+2+2+3+2`), tablet 2-col, and mobile 1-col layout with dynamic row balancing across category filters
 - **4 HUD Color Themes** — `SOLAR` (light), `CYAN`, `MATRIX`, and `RED` dark modes with semantic high-contrast surfaces
 - **Interactive Terminal Shell (`>_ SHELL`)** — Built-in command console (`help`, `whoami`, `skills`, `projects`, `certs`, `roadmap`, `theme`, `boot`, `contact`, `clear`)
 - **100% Self-Contained Single-File Build** — Embedded base64 PNGs for both verified certificates and stylized 3D character renders (`docs/index.html` and `portfolio.html`) — works seamlessly on GitHub Pages, Netlify Drop, or offline
@@ -20,7 +20,8 @@ Interactive personal cybersecurity portfolio showcasing **6 open-source reposito
 
 | Project | Stack | Status | Links |
 | :--- | :--- | :--- | :--- |
-| **AI SOC Triage Engine** | Python 3.10+, Wazuh, Suricata, Sysmon, DFIR-IRIS, MITRE ATLAS | Flagship • Open Source | [GitHub](https://github.com/akshaygadadharan/ai-soc-triage-engine) |
+| **agent-edr — MCP Security Proxy** | Python, JSON-RPC 2.0, Least-Privilege Policies, IP-Pinned Egress, HMAC-SHA256 | Flagship • Open Source | [GitHub](https://github.com/akshaygadadharan/agent-edr) |
+| **AI SOC Triage Engine** | Python 3.10+, Wazuh, Suricata, Sysmon, DFIR-IRIS, MITRE ATLAS | Open Source | [GitHub](https://github.com/akshaygadadharan/ai-soc-triage-engine) |
 | **PortWatch v5.2** | Python `asyncio`, Node.js, TLS Audit, MITRE ATT&CK, SQLite3 | Completed • Live App | [Live Demo](https://akshaygadadharan.github.io/portwatch/) · [GitHub](https://github.com/akshaygadadharan/portwatch) |
 | **Credit Card Fraud Detection (AegisCard v3)** | Python ML, SQLite3, Vanilla JS, HMAC-SHA256, 3D Card UI | Completed • Live App | [Live Demo](https://akshaygadadharan.github.io/credit-card-fraud-detection/) · [GitHub](https://github.com/akshaygadadharan/credit-card-fraud-detection) |
 | **Smart AI Resume Analyzer** | HTML5, Vanilla JS, BM25 Engine, PDF/DOCX Parsing | Completed • Live App | [Live Demo](https://akshaygadadharan.github.io/smart-ai-resume-analyzer/) · [GitHub](https://github.com/akshaygadadharan/smart-ai-resume-analyzer) |
