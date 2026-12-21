@@ -1,6 +1,6 @@
 # Akshay G — Cybersecurity Portfolio
 
-Interactive personal cybersecurity portfolio showcasing **7 open-source repositories** (with **4 live web demos**), **5 active security labs**, **verified certifications**, **interactive motion slides**, a **unified 12-column Bento showcase**, and a **terminal-style HUD shell**.
+Interactive personal cybersecurity portfolio showcasing **7 open-source repositories** (with **4 live web demos**), **4 active security labs**, **verified certifications**, **interactive motion slides**, a **unified 12-column Bento showcase**, and a **terminal-style HUD shell**.
 
 **Live Site:** [akshaygadadharan.github.io/portfolio](https://akshaygadadharan.github.io/portfolio/)
 
@@ -9,7 +9,7 @@ Interactive personal cybersecurity portfolio showcasing **7 open-source reposito
 ## Key Features
 
 - **Interactive Motion Slides Showcase (`#highlights`)** — 6-slide flagship carousel (leading with `agent-edr`) with keyboard navigation (`ArrowLeft`/`ArrowRight`), touch swipe, tab selectors, progress indicator, optional auto-play, and `prefers-reduced-motion` support
-- **Unified 12-Column Responsive Bento Grid (`#projects`)** — Gapless desktop (`1+2+2+2+3+2`), tablet 2-col, and mobile 1-col layout with dynamic row balancing across category filters
+- **Unified 12-Column Responsive Bento Grid (`#projects`)** — Gapless desktop (`1+2+2+3+3`), tablet 2-col, and mobile 1-col layout with dynamic row balancing across category filters
 - **4 HUD Color Themes** — `SOLAR` (light), `CYAN`, `MATRIX`, and `RED` dark modes with semantic high-contrast surfaces
 - **Interactive Terminal Shell (`>_ SHELL`)** — Built-in command console (`help`, `whoami`, `skills`, `projects`, `certs`, `roadmap`, `theme`, `boot`, `contact`, `clear`)
 - **100% Self-Contained Single-File Build** — Embedded base64 PNGs for both verified certificates and stylized 3D character renders (`docs/index.html` and `portfolio.html`) — works seamlessly on GitHub Pages, Netlify Drop, or offline
@@ -28,7 +28,7 @@ Interactive personal cybersecurity portfolio showcasing **7 open-source reposito
 | **ROOST Interactive Showcase** | HTML5, CSS3, Vanilla JS, Kinetic UI | Completed • Live App | [Live Demo](https://akshaygadadharan.github.io/roost/) · [GitHub](https://github.com/akshaygadadharan/roost) |
 | **APEX LOOP Racing** | Three.js, Vite, WebGL, WebAudio, Capacitor Android | Completed • 3D Game | [GitHub](https://github.com/akshaygadadharan/apex-loop-racing) |
 
-*Active Labs (In Progress):* Network Security Scanner, SOC Home Lab, Python Log Analyzer, Web Security Lab, and LLM Security Lab.
+*Active Labs (In Progress):* Network Security Scanner, Python Log Analyzer, Web Security Lab, and LLM Security Lab.
 
 ---
 
