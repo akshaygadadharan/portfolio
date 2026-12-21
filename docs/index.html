@@ -5734,7 +5734,7 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
               </div>
             </div>
             <div class="ms-nav-group">
-              <button type="button" class="ms-auto-btn" id="msAutoBtn" aria-pressed="false">AUTO: OFF</button>
+              <button type="button" class="ms-auto-btn" id="msAutoBtn" aria-pressed="true">AUTO: ON</button>
               <span class="ms-counter" id="msCounter" aria-live="polite">01 / 06</span>
               <button type="button" class="ms-nav-btn" id="msPrev" aria-label="Previous featured slide">&lt;</button>
               <button type="button" class="ms-nav-btn" id="msNext" aria-label="Next featured slide">&gt;</button>
@@ -7363,9 +7363,15 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
 
   if (motionSlides && msTrack && msSlides.length) {
     let msIdx = 0;
-    let msAuto = false;
+    let msAuto = !prefersReducedMotion;
     let msTimer = null;
     let msPointerStartX = null;
+
+    function syncMsAutoUi() {
+      if (!msAutoBtn) return;
+      msAutoBtn.setAttribute('aria-pressed', String(msAuto));
+      msAutoBtn.textContent = msAuto ? 'AUTO: ON' : 'AUTO: OFF';
+    }
 
     function updateMotionSlide(idx) {
       msIdx = (idx + msSlides.length) % msSlides.length;
@@ -7391,7 +7397,7 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
 
     function startMsAuto() {
       stopMsAuto();
-      if (!msAuto || prefersReducedMotion || !fxEnabled) return;
+      if (!msAuto || !fxEnabled) return;
       msTimer = window.setInterval(() => {
         if (!document.hidden) updateMotionSlide(msIdx + 1);
       }, 4800);
@@ -7413,8 +7419,7 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
     });
     msAutoBtn?.addEventListener('click', () => {
       msAuto = !msAuto;
-      msAutoBtn.setAttribute('aria-pressed', String(msAuto));
-      msAutoBtn.textContent = msAuto ? 'AUTO: ON' : 'AUTO: OFF';
+      syncMsAutoUi();
       if (msAuto) startMsAuto();
       else stopMsAuto();
     });
@@ -7449,7 +7454,9 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
       }, { passive: true });
     }
 
+    syncMsAutoUi();
     updateMotionSlide(0);
+    startMsAuto();
   }
 
   /* 11. Mobile Navigation */
