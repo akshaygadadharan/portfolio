@@ -25,7 +25,7 @@ Interactive personal cybersecurity portfolio showcasing **6 open-source reposito
 | **Credit Card Fraud Detection (AegisCard v3)** | Python ML, SQLite3, Vanilla JS, HMAC-SHA256, 3D Card UI | Completed • Live App | [Live Demo](https://akshaygadadharan.github.io/credit-card-fraud-detection/) · [GitHub](https://github.com/akshaygadadharan/credit-card-fraud-detection) |
 | **Smart AI Resume Analyzer** | HTML5, Vanilla JS, BM25 Engine, PDF/DOCX Parsing | Completed • Live App | [Live Demo](https://akshaygadadharan.github.io/smart-ai-resume-analyzer/) · [GitHub](https://github.com/akshaygadadharan/smart-ai-resume-analyzer) |
 | **ROOST Interactive Showcase** | HTML5, CSS3, Vanilla JS, Kinetic UI | Completed • Live App | [Live Demo](https://akshaygadadharan.github.io/roost/) · [GitHub](https://github.com/akshaygadadharan/roost) |
-| **Simple Car Game** | Core Programming, Game Loop, Git/GitHub | Completed | [GitHub](https://github.com/akshaygadadharan/simple-car-game) |
+| **APEX LOOP Racing** | Three.js, Vite, WebGL, WebAudio, Capacitor Android | Completed • 3D Game | [GitHub](https://github.com/akshaygadadharan/apex-loop-racing) |
 
 *Active Labs (In Progress):* Network Security Scanner, SOC Home Lab, Python Log Analyzer, Web Security Lab, and LLM Security Lab.
 
