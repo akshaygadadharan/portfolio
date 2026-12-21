@@ -5379,28 +5379,89 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
             <p class="eyebrow">Featured Motion Deck</p>
             <h2 id="highlights-heading" class="section-title">Interactive Build Slides</h2>
             <p class="section-lead">
-              Step through the five flagship engineering repositories with architecture visuals, verified capabilities, and direct repository or live demo access.
+              Step through the six flagship engineering repositories with architecture visuals, verified capabilities, and direct repository or live demo access.
             </p>
           </div>
-          <span class="proj-kpi-chip proj-kpi-chip--accent mono">05 FLAGSHIP SLIDES // KEYBOARD &amp; SWIPE</span>
+          <span class="proj-kpi-chip proj-kpi-chip--accent mono">06 FLAGSHIP SLIDES // KEYBOARD &amp; SWIPE</span>
         </div>
 
         <div class="ms-carousel reveal" id="motionSlides" data-reveal="scale" role="region" aria-roledescription="carousel" aria-label="Featured projects motion slide showcase" tabindex="0">
           <div class="ms-tabs" role="tablist" aria-label="Select flagship project slide">
-            <button type="button" class="ms-tab is-active" role="tab" aria-selected="true" aria-controls="ms-slide-0" data-ms-tab="0">01 &bull; AI SOC Engine</button>
-            <button type="button" class="ms-tab" role="tab" aria-selected="false" aria-controls="ms-slide-1" data-ms-tab="1">02 &bull; PortWatch v5.2</button>
-            <button type="button" class="ms-tab" role="tab" aria-selected="false" aria-controls="ms-slide-2" data-ms-tab="2">03 &bull; AegisCard v3</button>
-            <button type="button" class="ms-tab" role="tab" aria-selected="false" aria-controls="ms-slide-3" data-ms-tab="3">04 &bull; Resume AI</button>
-            <button type="button" class="ms-tab" role="tab" aria-selected="false" aria-controls="ms-slide-4" data-ms-tab="4">05 &bull; ROOST UI</button>
+            <button type="button" class="ms-tab is-active" role="tab" aria-selected="true" aria-controls="ms-slide-0" data-ms-tab="0">01 &bull; agent-edr</button>
+            <button type="button" class="ms-tab" role="tab" aria-selected="false" aria-controls="ms-slide-1" data-ms-tab="1">02 &bull; AI SOC Engine</button>
+            <button type="button" class="ms-tab" role="tab" aria-selected="false" aria-controls="ms-slide-2" data-ms-tab="2">03 &bull; PortWatch v5.2</button>
+            <button type="button" class="ms-tab" role="tab" aria-selected="false" aria-controls="ms-slide-3" data-ms-tab="3">04 &bull; AegisCard v3</button>
+            <button type="button" class="ms-tab" role="tab" aria-selected="false" aria-controls="ms-slide-4" data-ms-tab="4">05 &bull; Resume AI</button>
+            <button type="button" class="ms-tab" role="tab" aria-selected="false" aria-controls="ms-slide-5" data-ms-tab="5">06 &bull; ROOST UI</button>
           </div>
 
           <div class="ms-viewport" id="msViewport">
             <div class="ms-track" id="msTrack" style="--ms-idx: 0;">
-              <!-- Slide 0: AI SOC Triage Engine -->
-              <article class="ms-slide" id="ms-slide-0" role="tabpanel" aria-label="Slide 1 of 5: AI SOC Triage Engine">
+              <!-- Slide 0: agent-edr MCP Security Proxy -->
+              <article class="ms-slide" id="ms-slide-0" role="tabpanel" aria-label="Slide 1 of 6: agent-edr MCP Security Proxy">
                 <div class="ms-slide-inner">
                   <div class="ms-slide-copy">
-                    <span class="ms-slide-eyebrow">01 / 05 &bull; FLAGSHIP SECURITY</span>
+                    <span class="ms-slide-eyebrow">01 / 06 &bull; FLAGSHIP MCP SECURITY</span>
+                    <h3 class="ms-slide-title">agent-edr — MCP Runtime Security Proxy</h3>
+                    <p class="ms-slide-desc">
+                      Zero-dependency MCP (Model Context Protocol) JSON-RPC 2.0 security proxy enforcing least-privilege tool policies, IP-pinned egress, bounded <code>shell=False</code> execution, session kill-switches, and tamper-evident HMAC-SHA256 audit logging before agent actions run.
+                    </p>
+                    <div class="ms-metrics">
+                      <div class="ms-metric">
+                        <span class="ms-metric-val">-32002</span>
+                        <span class="ms-metric-lbl">Kill-Switch Lockout</span>
+                      </div>
+                      <div class="ms-metric">
+                        <span class="ms-metric-val">HMAC-256</span>
+                        <span class="ms-metric-lbl">Audit Chain</span>
+                      </div>
+                      <div class="ms-metric">
+                        <span class="ms-metric-val">Zero</span>
+                        <span class="ms-metric-lbl">External Deps</span>
+                      </div>
+                    </div>
+                    <div class="ms-slide-actions">
+                      <a href="https://github.com/akshaygadadharan/agent-edr" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">View GitHub Repo &rarr;</a>
+                      <a href="#proj-agent-edr" class="btn btn-sm btn-secondary">Open in Bento Grid</a>
+                    </div>
+                  </div>
+                  <div class="ms-slide-visual" aria-hidden="true">
+                    <div class="ms-visual-top">
+                      <span>AGENT-EDR // JSON-RPC 2.0</span>
+                      <span class="ms-visual-tag">PRE-EXEC GUARD</span>
+                    </div>
+                    <svg class="ms-visual-svg" viewBox="0 0 360 150" fill="none">
+                      <rect x="14" y="52" width="76" height="46" rx="8" fill="#182032" stroke="#38bdf8" stroke-width="1.5"/>
+                      <text x="52" y="72" text-anchor="middle" fill="#e2e8f0" font-size="9" font-family="monospace">AI AGENT</text>
+                      <text x="52" y="85" text-anchor="middle" fill="#38bdf8" font-size="8" font-family="monospace">MCP CALL</text>
+                      <path d="M90 75 H122" stroke="#ff7a3d" stroke-width="2" stroke-dasharray="4 3"/>
+                      <rect x="122" y="34" width="112" height="82" rx="10" fill="#1e1718" stroke="#ff4d00" stroke-width="1.8"/>
+                      <text x="178" y="58" text-anchor="middle" fill="#ff8a4c" font-size="9" font-family="monospace" font-weight="700">POLICY ENGINE</text>
+                      <text x="178" y="73" text-anchor="middle" fill="#cbd5e1" font-size="8" font-family="monospace">Least-Privilege Gate</text>
+                      <text x="178" y="86" text-anchor="middle" fill="#fbbf24" font-size="8" font-family="monospace">Kill-Switch (-32002)</text>
+                      <text x="178" y="99" text-anchor="middle" fill="#34d399" font-size="8" font-family="monospace">shell=False Exec</text>
+                      <path d="M234 58 H264" stroke="#38bdf8" stroke-width="1.8"/>
+                      <path d="M234 92 H264" stroke="#34d399" stroke-width="1.8"/>
+                      <rect x="264" y="36" width="82" height="42" rx="8" fill="#141e2e" stroke="#38bdf8" stroke-width="1.4"/>
+                      <text x="305" y="55" text-anchor="middle" fill="#e2e8f0" font-size="8.5" font-family="monospace">IP-PINNED</text>
+                      <text x="305" y="68" text-anchor="middle" fill="#38bdf8" font-size="8" font-family="monospace">EGRESS TLS</text>
+                      <rect x="264" y="84" width="82" height="42" rx="8" fill="#122620" stroke="#34d399" stroke-width="1.4"/>
+                      <text x="305" y="103" text-anchor="middle" fill="#ecfdf5" font-size="8.5" font-family="monospace">HMAC-SHA256</text>
+                      <text x="305" y="116" text-anchor="middle" fill="#34d399" font-size="8" font-family="monospace">AUDIT CHAIN</text>
+                    </svg>
+                    <div class="ms-visual-log">
+                      <div>[POLICY] Tool call intercepted pre-execution</div>
+                      <div>[AUDIT] HMAC chain anchored (file / webhook / syslog)</div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Slide 1: AI SOC Triage Engine -->
+              <article class="ms-slide" id="ms-slide-1" role="tabpanel" aria-label="Slide 2 of 6: AI SOC Triage Engine">
+                <div class="ms-slide-inner">
+                  <div class="ms-slide-copy">
+                    <span class="ms-slide-eyebrow">02 / 06 &bull; SOC AUTOMATION</span>
                     <h3 class="ms-slide-title">Prompt-Injection-Hardened AI SOC Triage Engine</h3>
                     <p class="ms-slide-desc">
                       Zero-dependency Python 3.10+ security microservice for Wazuh 5.0, Suricata, Sysmon &amp; DFIR-IRIS that automates Tier-1 alert enrichment while defending against indirect prompt-injection payloads hidden inside log telemetry.
@@ -5451,11 +5512,11 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
                 </div>
               </article>
 
-              <!-- Slide 1: PortWatch v5.2 -->
-              <article class="ms-slide" id="ms-slide-1" role="tabpanel" aria-label="Slide 2 of 5: PortWatch v5.2">
+              <!-- Slide 2: PortWatch v5.2 -->
+              <article class="ms-slide" id="ms-slide-2" role="tabpanel" aria-label="Slide 3 of 6: PortWatch v5.2">
                 <div class="ms-slide-inner">
                   <div class="ms-slide-copy">
-                    <span class="ms-slide-eyebrow">02 / 05 &bull; RECON &amp; ATTACK SURFACE</span>
+                    <span class="ms-slide-eyebrow">03 / 06 &bull; RECON &amp; ATTACK SURFACE</span>
                     <h3 class="ms-slide-title">PortWatch v5.2 Local TCP Recon Workbench</h3>
                     <p class="ms-slide-desc">
                       Dual-engine Python asyncio and Node.js reconnaissance platform featuring two-stage TLS inspection, HTTP header auditing, SVG blast-radius topology, Host &times; Port matrix, and an ROI hardening simulator for authorized labs.
@@ -5505,11 +5566,11 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
                 </div>
               </article>
 
-              <!-- Slide 2: AegisCard v3 -->
-              <article class="ms-slide" id="ms-slide-2" role="tabpanel" aria-label="Slide 3 of 5: AegisCard v3 Credit Card Fraud Detection">
+              <!-- Slide 3: AegisCard v3 -->
+              <article class="ms-slide" id="ms-slide-3" role="tabpanel" aria-label="Slide 4 of 6: AegisCard v3 Credit Card Fraud Detection">
                 <div class="ms-slide-inner">
                   <div class="ms-slide-copy">
-                    <span class="ms-slide-eyebrow">03 / 05 &bull; FINSEC &amp; ML</span>
+                    <span class="ms-slide-eyebrow">04 / 06 &bull; FINSEC &amp; ML</span>
                     <h3 class="ms-slide-title">AegisCard v3 — Fraud Detection Workbench</h3>
                     <p class="ms-slide-desc">
                       Zero-dependency Python ML, SQLite3 &amp; Vanilla JS real-time fraud analyzer with an interactive matte-black 3D card, optical card scanner, Luhn/BIN &amp; HMAC-SHA256 tokenization, cloned PAN resolver, and geo-velocity analytics.
@@ -5556,11 +5617,11 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
                 </div>
               </article>
 
-              <!-- Slide 3: Smart AI Resume Analyzer -->
-              <article class="ms-slide" id="ms-slide-3" role="tabpanel" aria-label="Slide 4 of 5: Smart AI Resume Analyzer">
+              <!-- Slide 4: Smart AI Resume Analyzer -->
+              <article class="ms-slide" id="ms-slide-4" role="tabpanel" aria-label="Slide 5 of 6: Smart AI Resume Analyzer">
                 <div class="ms-slide-inner">
                   <div class="ms-slide-copy">
-                    <span class="ms-slide-eyebrow">04 / 05 &bull; ATS &amp; FAIR-SCREEN</span>
+                    <span class="ms-slide-eyebrow">05 / 06 &bull; ATS &amp; FAIR-SCREEN</span>
                     <h3 class="ms-slide-title">Smart AI Resume Analyzer</h3>
                     <p class="ms-slide-desc">
                       Multi-format PDF/DOCX parsing platform with column-aware reconstruction, structural ATS auditing, BM25 + 80+ synonym-cluster semantic JD matching across 7 career tracks, blind ranking, and defense-in-depth client controls.
@@ -5614,11 +5675,11 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
                 </div>
               </article>
 
-              <!-- Slide 4: ROOST Interactive Showcase -->
-              <article class="ms-slide" id="ms-slide-4" role="tabpanel" aria-label="Slide 5 of 5: ROOST Interactive Showcase">
+              <!-- Slide 5: ROOST Interactive Showcase -->
+              <article class="ms-slide" id="ms-slide-5" role="tabpanel" aria-label="Slide 6 of 6: ROOST Interactive Showcase">
                 <div class="ms-slide-inner">
                   <div class="ms-slide-copy">
-                    <span class="ms-slide-eyebrow">05 / 05 &bull; KINETIC FRONT-END</span>
+                    <span class="ms-slide-eyebrow">06 / 06 &bull; KINETIC FRONT-END</span>
                     <h3 class="ms-slide-title">ROOST Interactive Motion Showcase</h3>
                     <p class="ms-slide-desc">
                       Zero-framework bird-inspired footwear showcase engineered in pure HTML5, CSS3, and Vanilla JS—featuring a kinetic panel-wipe slider, 13 dynamically themed bird palettes, filterable cuts, interactive motion stages, and cinema modal.
@@ -5669,12 +5730,12 @@ html.js-reveal body.fx-off .reveal:not(.is-visible) {
           <div class="ms-controls">
             <div class="ms-progress-wrap" aria-hidden="true">
               <div class="ms-progress-track">
-                <div class="ms-progress-fill" id="msProgressFill" style="width: 20%;"></div>
+                <div class="ms-progress-fill" id="msProgressFill" style="width: 16.67%;"></div>
               </div>
             </div>
             <div class="ms-nav-group">
               <button type="button" class="ms-auto-btn" id="msAutoBtn" aria-pressed="false">AUTO: OFF</button>
-              <span class="ms-counter" id="msCounter" aria-live="polite">01 / 05</span>
+              <span class="ms-counter" id="msCounter" aria-live="polite">01 / 06</span>
               <button type="button" class="ms-nav-btn" id="msPrev" aria-label="Previous featured slide">&lt;</button>
               <button type="button" class="ms-nav-btn" id="msNext" aria-label="Next featured slide">&gt;</button>
             </div>

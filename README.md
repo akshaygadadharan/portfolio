@@ -8,7 +8,7 @@ Interactive personal cybersecurity portfolio showcasing **7 open-source reposito
 
 ## Key Features
 
-- **Interactive Motion Slides Showcase (`#highlights`)** — 5-slide flagship carousel with keyboard navigation (`ArrowLeft`/`ArrowRight`), touch swipe, tab selectors, progress indicator, optional auto-play, and `prefers-reduced-motion` support
+- **Interactive Motion Slides Showcase (`#highlights`)** — 6-slide flagship carousel (leading with `agent-edr`) with keyboard navigation (`ArrowLeft`/`ArrowRight`), touch swipe, tab selectors, progress indicator, optional auto-play, and `prefers-reduced-motion` support
 - **Unified 12-Column Responsive Bento Grid (`#projects`)** — Gapless desktop (`1+2+2+2+3+2`), tablet 2-col, and mobile 1-col layout with dynamic row balancing across category filters
 - **4 HUD Color Themes** — `SOLAR` (light), `CYAN`, `MATRIX`, and `RED` dark modes with semantic high-contrast surfaces
 - **Interactive Terminal Shell (`>_ SHELL`)** — Built-in command console (`help`, `whoami`, `skills`, `projects`, `certs`, `roadmap`, `theme`, `boot`, `contact`, `clear`)
