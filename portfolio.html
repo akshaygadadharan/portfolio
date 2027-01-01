@@ -5908,19 +5908,23 @@ body:not([data-theme="solar"]) .site-header .nav-link.is-active {
   -webkit-backface-visibility: hidden;
 }
 
-/* Position split "Akshay" and "G" tightly on either side of the ears */
+/* Position split "Akshay" and "G" symmetrically hugging both ears on exact same baseline */
+.cinema-split-type {
+  align-items: end !important;
+}
 .cinema-name-left {
   justify-self: end !important;
   text-align: right !important;
-  padding-right: clamp(8px, 1.4vw, 22px);
+  padding-right: 6px !important;
 }
 .cinema-name-right {
   justify-self: start !important;
   text-align: left !important;
-  padding-left: clamp(8px, 1.4vw, 22px);
+  padding-left: 0 !important;
+  margin-left: -28px !important;
 }
 .cinema-center-spacer {
-  width: clamp(220px, 28vw, 370px) !important;
+  width: clamp(185px, 21vw, 275px) !important;
 }
 
   
