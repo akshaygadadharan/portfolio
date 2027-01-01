@@ -84,54 +84,6 @@
   color-scheme: dark;
 }
 
-body[data-theme="solar"] {
-  --brand: #ff4d00;
-  --brand-hover: #e54500;
-  --brand-deep: #c93b00;
-  --brand-soft: rgba(255, 77, 0, 0.08);
-  --brand-rgb: 255, 77, 0;
-  --accent-secondary: #0f9d58;
-  --accent-secondary-rgb: 15, 157, 88;
-  --bg-page: #ffffff;
-  --bg-subtle: #f8f8f7;
-  --bg-surface: #ffffff;
-  --bg-surface-alt: #f4f4f2;
-  --bg-dark: #111111;
-  --bg-dark-soft: #1a1a1a;
-  --ink: #111111;
-  --ink-secondary: #4a4f59;
-  --ink-muted: #666b75;
-  --ink-on-brand: #ffffff;
-  --section-brand-bg: #d93b00;
-  --section-brand-ink: #ffffff;
-  --section-brand-muted: rgba(255, 255, 255, 0.92);
-  --section-brand-border: transparent;
-  --card-on-brand-bg: #ffffff;
-  --card-on-brand-ink: #111111;
-  --card-on-brand-muted: #4a4f59;
-  --inner-glass-bg: rgba(14, 14, 18, 0.42);
-  --inner-glass-border: rgba(255, 255, 255, 0.24);
-  --console-card-bg: #14151a;
-  --console-card-ink: #f8fafc;
-  --console-input-bg: #ffffff;
-  --console-input-ink: #111111;
-  --ornament-stroke: #ffffff;
-  --vault-header-bg: #ff4d00;
-  --vault-header-hover: #e54500;
-  --vault-header-ink: #ffffff;
-  --tilt-alt-bg: #ffffff;
-  --tilt-alt-ink: #111111;
-  --border-subtle: rgba(17, 17, 17, 0.10);
-  --border-strong: rgba(17, 17, 17, 0.20);
-  --border-brand: rgba(255, 77, 0, 0.35);
-  --header-bg: rgba(255, 255, 255, 0.92);
-  --card-shadow: 0 12px 32px rgba(17, 17, 17, 0.07);
-  --card-shadow-hover: 0 22px 48px rgba(255, 77, 0, 0.14);
-  --rim-inset: inset 0 1px 0 rgba(255, 255, 255, 0.85);
-  --ambient-top: rgba(255, 77, 0, 0.055);
-  color-scheme: light;
-}
-
 /* Optional Cyber HUD Themes (Preserved from Original Portfolio Engine) */
 body[data-theme="cyan"] {
   --brand: #00e5ff;
@@ -4728,9 +4680,6 @@ body {
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
 }
-body[data-theme="solar"] .site-header .brand {
-  background: rgba(255, 255, 255, 0.85);
-}
 .site-header .brand-name-text {
   font-family: var(--font-display);
   font-weight: 800;
@@ -4766,10 +4715,6 @@ body[data-theme="solar"] .site-header .brand {
   gap: 2px;
   box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
 }
-body[data-theme="solar"] .nav-list {
-  background: rgba(255, 255, 255, 0.85);
-  box-shadow: 0 12px 28px rgba(17, 17, 17, 0.08);
-}
 .nav-link {
   padding: 8px 14px !important;
   border-radius: 999px !important;
@@ -4788,10 +4733,6 @@ body[data-theme="solar"] .nav-list {
   background: #ffffff !important;
   color: #0a0a0a !important;
   box-shadow: 0 4px 16px rgba(255, 255, 255, 0.16);
-}
-body[data-theme="solar"] .nav-link.is-active {
-  background: #111111 !important;
-  color: #ffffff !important;
 }
 .nav-utils {
   display: flex;
@@ -4832,10 +4773,6 @@ body[data-theme="solar"] .nav-link.is-active {
   color: var(--ink) !important;
   border-color: var(--brand) !important;
 }
-body[data-theme="solar"] .site-header .hud-pill-btn {
-  background: rgba(255, 255, 255, 0.85) !important;
-}
-
 /* --- 2. Scroll-Triggered Portrait Reveal Hero --- */
 .cinema-hero-track {
   position: relative;
@@ -5148,14 +5085,8 @@ body[data-theme="solar"] .site-header .hud-pill-btn {
   color: #333333;
   transition: color 240ms ease;
 }
-body[data-theme="solar"] .about-illum-bio .illum-word {
-  color: #d4d4d8;
-}
 .about-illum-bio .illum-word.is-lit {
   color: #ffffff;
-}
-body[data-theme="solar"] .about-illum-bio .illum-word.is-lit {
-  color: #111111;
 }
 .about-panel,
 .interests-panel {
@@ -5205,16 +5136,9 @@ body[data-theme="solar"] .about-illum-bio .illum-word.is-lit {
   color: rgba(255, 255, 255, 0.38);
   transition: color 180ms ease;
 }
-body[data-theme="solar"] .tech-logo-item {
-  color: rgba(17, 17, 17, 0.42);
-}
 .tech-logo-item:hover {
   color: #ffffff;
 }
-body[data-theme="solar"] .tech-logo-item:hover {
-  color: #111111;
-}
-
 /* --- 6. Services Section (Full-Row Solid #FF4D00 Hover) --- */
 .services-section {
   background: var(--bg-page);
@@ -5413,12 +5337,6 @@ body[data-theme="solar"] .tech-logo-item:hover {
   margin-top: clamp(28px, 5vw, 56px);
   user-select: none;
 }
-body[data-theme="solar"] .footer-giant-wordmark {
-  background: linear-gradient(180deg, rgba(17, 17, 17, 0.16) 0%, rgba(255, 77, 0, 0.35) 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent !important;
-}
 .back-to-top {
   color: var(--ink) !important;
   border-color: var(--border-strong) !important;
@@ -5481,9 +5399,6 @@ html {
 .site-header {
   background: linear-gradient(180deg, rgba(10, 10, 10, 0.86) 0%, rgba(10, 10, 10, 0.42) 72%, rgba(10, 10, 10, 0) 100%) !important;
 }
-body[data-theme="solar"] .site-header {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.45) 72%, rgba(255, 255, 255, 0) 100%) !important;
-}
 .site-header .brand {
   background: transparent !important;
   border: none !important;
@@ -5498,9 +5413,6 @@ body[data-theme="solar"] .site-header {
   font-size: 1.02rem !important;
   letter-spacing: 0.06em !important;
   color: #ffffff !important;
-}
-body[data-theme="solar"] .site-header .brand-name-text {
-  color: #111111 !important;
 }
 .site-header .primary-nav {
   max-width: none !important;
@@ -5517,11 +5429,6 @@ body[data-theme="solar"] .site-header .brand-name-text {
   border: 1px solid rgba(255, 255, 255, 0.14) !important;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5) !important;
 }
-body[data-theme="solar"] .site-header .nav-list {
-  background: rgba(255, 255, 255, 0.88) !important;
-  border-color: rgba(17, 17, 17, 0.12) !important;
-}
-
 /* Profile strip utility bar (preserves >_ SHELL, HUD Theme Switcher, FX Toggle) */
 .profile-util-bar {
   display: flex;
@@ -5652,75 +5559,75 @@ body[data-theme="solar"] .site-header .nav-list {
 }
 
 /* Unified front-to-back theme tokens for every single section & surface */
-body:not([data-theme="solar"]) .form-group input.is-invalid,
-body:not([data-theme="solar"]) .form-group textarea.is-invalid {
+body .form-group input.is-invalid,
+body .form-group textarea.is-invalid {
   background: rgba(255, 77, 109, 0.14) !important;
   border-color: #ff4d6d !important;
   color: #f5f5f5 !important;
 }
-body:not([data-theme="solar"]) .resume-banner,
-body:not([data-theme="solar"]) .contact-details,
-body:not([data-theme="solar"]) .skills-spotlight-box,
-body:not([data-theme="solar"]) .billboard-frame,
-body:not([data-theme="solar"]) .vault-item,
-body:not([data-theme="solar"]) .modal-card,
-body:not([data-theme="solar"]) .shell-window,
-body:not([data-theme="solar"]) .info-card,
-body:not([data-theme="solar"]) .milestone-card,
-body:not([data-theme="solar"]) .cert-card,
-body:not([data-theme="solar"]) .project-card,
-body:not([data-theme="solar"]) .ms-viewport,
-body:not([data-theme="solar"]) .hero-panel {
+body .resume-banner,
+body .contact-details,
+body .skills-spotlight-box,
+body .billboard-frame,
+body .vault-item,
+body .modal-card,
+body .shell-window,
+body .info-card,
+body .milestone-card,
+body .cert-card,
+body .project-card,
+body .ms-viewport,
+body .hero-panel {
   background: #121212 !important;
   border-color: #222222 !important;
   color: #f5f5f5 !important;
 }
-body:not([data-theme="solar"]) .site-footer .footer-bio,
-body:not([data-theme="solar"]) .site-footer .footer-explore-list a,
-body:not([data-theme="solar"]) .site-footer .footer-col-title {
+body .site-footer .footer-bio,
+body .site-footer .footer-explore-list a,
+body .site-footer .footer-col-title {
   color: #d4d4d4 !important;
 }
-body:not([data-theme="solar"]) .site-footer .footer-explore-list a:hover {
+body .site-footer .footer-explore-list a:hover {
   color: #ff4d00 !important;
 }
-body:not([data-theme="solar"]) .site-footer .footer-circle-btn {
+body .site-footer .footer-circle-btn {
   background: #121212 !important;
   border: 1px solid #2b2b2b !important;
   color: #f5f5f5 !important;
 }
-body:not([data-theme="solar"]) .site-footer .footer-circle-btn:hover {
+body .site-footer .footer-circle-btn:hover {
   border-color: #ff4d00 !important;
   color: #ff4d00 !important;
 }
-body:not([data-theme="solar"]) .contact-orange-section .contact-lead-copy,
-body:not([data-theme="solar"]) .contact-orange-section .placeholder-notice,
-body:not([data-theme="solar"]) .contact-orange-section .contact-label,
-body:not([data-theme="solar"]) .contact-orange-section .field-error,
-body:not([data-theme="solar"]) .contact-orange-section .form-group label,
-body:not([data-theme="solar"]) .contact-orange-section .console-tag {
+body .contact-orange-section .contact-lead-copy,
+body .contact-orange-section .placeholder-notice,
+body .contact-orange-section .contact-label,
+body .contact-orange-section .field-error,
+body .contact-orange-section .form-group label,
+body .contact-orange-section .console-tag {
   color: #e5e5e5 !important;
 }
-body:not([data-theme="solar"]) .contact-orange-section .field-error {
+body .contact-orange-section .field-error {
   color: #ff6b81 !important;
 }
-body:not([data-theme="solar"]) .contact-orange-section .contact-value {
+body .contact-orange-section .contact-value {
   color: #ff7a3d !important;
 }
-body:not([data-theme="solar"]) .billboard-section,
-body:not([data-theme="solar"]) .skills-section,
-body:not([data-theme="solar"]) .journey-section,
-body:not([data-theme="solar"]) .achievements-section,
-body:not([data-theme="solar"]) .certs-section,
-body:not([data-theme="solar"]) .projects-section,
-body:not([data-theme="solar"]) .slides-section,
-body:not([data-theme="solar"]) .cinema-profile-strip,
-body:not([data-theme="solar"]) .marquee-stats-bar,
-body:not([data-theme="solar"]) .tech-logos-strip {
+body .billboard-section,
+body .skills-section,
+body .journey-section,
+body .achievements-section,
+body .certs-section,
+body .projects-section,
+body .slides-section,
+body .cinema-profile-strip,
+body .marquee-stats-bar,
+body .tech-logos-strip {
   background: #0a0a0a !important;
   color: #f5f5f5 !important;
 }
-body:not([data-theme="solar"]) .ms-slide-visual,
-body:not([data-theme="solar"]) .project-preview-frame {
+body .ms-slide-visual,
+body .project-preview-frame {
   background: #0a0a0a !important;
   border-color: #262626 !important;
 }
@@ -5805,7 +5712,7 @@ body:not([data-theme="solar"]) .project-preview-frame {
 }
 
 /* Fix nav-link active pill contrast across ALL dark themes */
-body:not([data-theme="solar"]) .site-header .nav-link.is-active {
+body .site-header .nav-link.is-active {
   background: #ffffff !important;
   color: #0a0a0a !important;
 }
@@ -6134,7 +6041,7 @@ body:not([data-theme="solar"]) .site-header .nav-link.is-active {
           <button type="button" class="hud-pill-btn shell-btn" id="shellToggle" title="Open interactive terminal (Shortcut: `)">
             <span>&gt;_ SHELL</span>
           </button>
-          <button type="button" class="hud-pill-btn" id="themeToggle" title="Cycle HUD color theme (Obsidian / Cyan / Matrix / Red / Solar)">
+          <button type="button" class="hud-pill-btn" id="themeToggle" title="Cycle HUD color theme (Obsidian / Cyan / Matrix / Red)">
             <span id="themeLabel">HUD: OBSIDIAN</span>
           </button>
           <button type="button" class="hud-pill-btn fx-toggle" id="fxToggle" aria-pressed="true" title="Toggle animations and particle mesh">
@@ -8474,13 +8381,12 @@ body:not([data-theme="solar"]) .site-header .nav-link.is-active {
     preloader.hidden = true;
   }
 
-  /* 1. Theme Engine (Solar Video Default + Cyan / Matrix / Redteam) */
+  /* 1. Theme Engine (Obsidian Default + Cyan / Matrix / Redteam) */
   const themes = [
     { id: 'obsidian', label: 'OBSIDIAN', rgb1: '255, 77, 0', rgb2: '255, 255, 255' },
     { id: 'cyan', label: 'CYAN', rgb1: '0, 229, 255', rgb2: '0, 255, 157' },
     { id: 'matrix', label: 'MATRIX', rgb1: '0, 255, 136', rgb2: '125, 255, 179' },
-    { id: 'redteam', label: 'RED', rgb1: '255, 59, 107', rgb2: '255, 148, 77' },
-    { id: 'solar', label: 'SOLAR', rgb1: '255, 77, 0', rgb2: '17, 17, 17' }
+    { id: 'redteam', label: 'RED', rgb1: '255, 59, 107', rgb2: '255, 148, 77' }
   ];
   let themeIdx = 0;
 
@@ -9644,7 +9550,7 @@ body:not([data-theme="solar"]) .site-header .nav-link.is-active {
         '  projects  - List planned & in-progress security labs\n' +
         '  certs     - Show verified credentials\n' +
         '  roadmap   - View cybersecurity learning roadmap\n' +
-        '  theme     - Cycle HUD color theme (Solar / Cyan / Matrix / Red)\n' +
+        '  theme     - Cycle HUD color theme (Obsidian / Cyan / Matrix / Red)\n' +
         '  boot      - Play hacker boot sequence\n' +
         '  contact   - Jump to secure contact console\n' +
         '  clear     - Clear terminal output'
