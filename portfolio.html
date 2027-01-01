@@ -5893,7 +5893,7 @@ body:not([data-theme="solar"]) .site-header .nav-link.is-active {
 }
 
   
-/* Real Talking-Head Hero Video Framing */
+/* Real Talking-Head Hero Video Framing + Crisp Visual Enhancement */
 #cinemaHeroVideo {
   width: 100%;
   height: 100%;
@@ -5903,6 +5903,24 @@ body:not([data-theme="solar"]) .site-header .nav-link.is-active {
   pointer-events: none;
   display: block;
   background: #050505;
+  filter: contrast(1.09) saturate(1.12) brightness(1.02) !important;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+/* Position split "Akshay" and "G" tightly on either side of the ears */
+.cinema-name-left {
+  justify-self: end !important;
+  text-align: right !important;
+  padding-right: clamp(8px, 1.4vw, 22px);
+}
+.cinema-name-right {
+  justify-self: start !important;
+  text-align: left !important;
+  padding-left: clamp(8px, 1.4vw, 22px);
+}
+.cinema-center-spacer {
+  width: clamp(220px, 28vw, 370px) !important;
 }
 
   
