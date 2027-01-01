@@ -9974,8 +9974,8 @@ body:not([data-theme="solar"]) .site-header .nav-link.is-active {
     }
   });
 
-  // Stop speech cleanly on tab unload
-  window.addEventListener('beforeunload', stopVoiceIntro);
+  // Mute cleanly on tab unload
+  window.addEventListener('beforeunload', playMutedLoop);
 
 })();
   </script>
