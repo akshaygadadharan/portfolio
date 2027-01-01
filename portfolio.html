@@ -5220,7 +5220,8 @@ body[data-theme="solar"] .tech-logo-item:hover {
   background: var(--bg-page);
   border-top: 1px solid var(--border-subtle);
   border-bottom: 1px solid var(--border-subtle);
-  padding: clamp(72px, 9vw, 128px) 0;
+  padding: clamp(92px, 10vw, 136px) 0 clamp(72px, 9vw, 128px);
+  scroll-margin-top: 88px;
 }
 .services-micro-top {
   display: flex;
@@ -5469,9 +5470,175 @@ body[data-theme="solar"] .footer-giant-wordmark {
   }
 }
 
+  
+/* ==========================================================================
+   VIDEO-EXACT 1:1 REFINEMENT PASS (from uploaded reference video 00:00-00:38)
+   ========================================================================== */
+/* Clean top navbar matching 00:00 - 00:38: PORTFOLIO | [Home Projects Services Contact] | Start a Project ↗ */
+html {
+  scroll-padding-top: 88px;
+}
+.site-header {
+  background: linear-gradient(180deg, rgba(10, 10, 10, 0.86) 0%, rgba(10, 10, 10, 0.42) 72%, rgba(10, 10, 10, 0) 100%) !important;
+}
+body[data-theme="solar"] .site-header {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.45) 72%, rgba(255, 255, 255, 0) 100%) !important;
+}
+.site-header .brand {
+  background: transparent !important;
+  border: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  padding: 6px 0 !important;
+}
+.site-header .brand-mark { display: none !important; }
+.site-header .brand-name-text {
+  font-family: var(--font-display) !important;
+  font-weight: 800 !important;
+  font-size: 1.02rem !important;
+  letter-spacing: 0.06em !important;
+  color: #ffffff !important;
+}
+body[data-theme="solar"] .site-header .brand-name-text {
+  color: #111111 !important;
+}
+.site-header .primary-nav {
+  max-width: none !important;
+  justify-content: center !important;
+}
+.site-header .nav-utils {
+  display: none !important;
+}
+.site-header .nav-list {
+  margin: 0 auto !important;
+  padding: 5px 6px !important;
+  gap: 4px !important;
+  background: rgba(18, 18, 18, 0.80) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5) !important;
+}
+body[data-theme="solar"] .site-header .nav-list {
+  background: rgba(255, 255, 255, 0.88) !important;
+  border-color: rgba(17, 17, 17, 0.12) !important;
+}
+
+/* Profile strip utility bar (preserves >_ SHELL, HUD Theme Switcher, FX Toggle) */
+.profile-util-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 24px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.profile-util-bar .hud-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  color: var(--ink-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color 180ms ease, color 180ms ease;
+}
+.profile-util-bar .hud-pill-btn:hover {
+  color: var(--ink);
+  border-color: var(--brand);
+}
+
+/* Hero portrait reveal — match 00:00 eyes close-up -> 00:04 full head-and-shoulders */
+.cinema-hero-sticky {
+  background: #050505 !important;
+}
+.cinema-portrait-img {
+  object-fit: cover !important;
+  object-position: 50% 24% !important;
+  transform-origin: 50% 28% !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+  filter: contrast(1.08) saturate(1.12) brightness(0.96) !important;
+}
+.cinema-vignette {
+  background:
+    radial-gradient(ellipse 68% 72% at 50% 42%, rgba(255, 77, 0, 0) 32%, rgba(5, 5, 5, 0.72) 100%),
+    linear-gradient(180deg, rgba(5, 5, 5, 0.45) 0%, rgba(5, 5, 5, 0) 24%, rgba(5, 5, 5, 0) 68%, rgba(10, 10, 10, 0.94) 100%) !important;
+}
+.cinema-name-hi {
+  font-family: var(--font-sans) !important;
+  font-size: clamp(0.92rem, 1.35vw, 1.25rem) !important;
+  font-weight: 500 !important;
+  color: rgba(255, 255, 255, 0.9) !important;
+  letter-spacing: 0.02em !important;
+  text-transform: none !important;
+  margin-bottom: 4px !important;
+}
+.cinema-name-giant {
+  font-family: var(--font-display) !important;
+  font-size: clamp(3.2rem, 9.8vw, 8.8rem) !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.04em !important;
+  line-height: 0.9 !important;
+}
+.cinema-trust-badge {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  backdrop-filter: none !important;
+  margin-bottom: 8px !important;
+  font-size: 0.74rem !important;
+  color: rgba(255, 255, 255, 0.84) !important;
+}
+.cinema-headline {
+  font-size: clamp(1.35rem, 2.25vw, 2.05rem) !important;
+  line-height: 1.12 !important;
+  margin-bottom: 14px !important;
+}
+
+/* About bio — justified giant monospace word-by-word reveal matching 00:06 & 00:22 */
+.about-illum-bio {
+  text-align: justify !important;
+  font-size: clamp(1.22rem, 2.35vw, 2.05rem) !important;
+  line-height: 1.46 !important;
+  letter-spacing: -0.01em !important;
+}
+
+/* SERVICES — centered giant heading & crisp full-row #FF4D00 hover matching 00:12 & 00:14 */
+.services-giant-title {
+  text-align: center !important;
+  font-size: clamp(3.2rem, 8.6vw, 6.8rem) !important;
+  letter-spacing: -0.03em !important;
+  margin-bottom: clamp(36px, 5vw, 60px) !important;
+}
+.service-row:hover,
+.service-row:focus-visible {
+  background: #ff4d00 !important;
+  color: #ffffff !important;
+}
+.service-row:hover .service-row-idx,
+.service-row:focus-visible .service-row-idx,
+.service-row:hover .service-row-desc,
+.service-row:focus-visible .service-row-desc {
+  color: #ffffff !important;
+}
+
+/* Mega Footer wordmark matching 00:16 & 00:34 silver-white fade */
+.footer-giant-wordmark {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(160, 160, 160, 0.35) 55%, rgba(10, 10, 10, 0.02) 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+  letter-spacing: -0.04em !important;
+}
+
   </style>
 </head>
-<body data-theme="solar">
+<body data-theme="obsidian">
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
   <div class="page-grain" aria-hidden="true"></div>
@@ -5526,7 +5693,7 @@ body[data-theme="solar"] .footer-giant-wordmark {
           </svg>
         </span>
         <span class="brand-wordmark">
-          <span class="brand-name-text">AKSHAY G</span>
+          <span class="brand-name-text">PORTFOLIO</span>
           <svg class="brand-swoosh" viewBox="0 0 80 10" fill="none" aria-hidden="true">
             <path d="M2 2 C 26 9, 54 9, 78 2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
           </svg>
@@ -5539,25 +5706,10 @@ body[data-theme="solar"] .footer-giant-wordmark {
             <li><a href="#top" class="nav-link is-active">Home</a></li>
             <li><a href="#projects" class="nav-link">Projects</a></li>
             <li><a href="#services" class="nav-link">Services</a></li>
-            <li><a href="#skills" class="nav-link">Skills</a></li>
-            <li><a href="#certifications" class="nav-link">Certs</a></li>
             <li><a href="#contact" class="nav-link">Contact</a></li>
           </ul>
 
-          <div class="nav-utils">
-            <button type="button" class="hud-pill-btn shell-btn" id="shellToggle" title="Open interactive terminal (Shortcut: `)">
-              <span>&gt;_ SHELL</span>
-            </button>
-
-            <button type="button" class="hud-pill-btn" id="themeToggle" title="Cycle HUD color theme (Solar / Cyan / Matrix / Red)">
-              <span id="themeLabel">HUD: OBSIDIAN</span>
-            </button>
-
-            <button type="button" class="hud-pill-btn fx-toggle" id="fxToggle" aria-pressed="true" title="Toggle animations and particle mesh">
-              <span class="fx-dot" aria-hidden="true"></span>
-              <span id="fxLabel">FX: ON</span>
-            </button>
-          </div>
+          
         </nav>
 
         <a href="#contact" class="nav-cta-pill">Start a Project &#x2197;</a>
@@ -5588,7 +5740,7 @@ body[data-theme="solar"] .footer-giant-wordmark {
         <div class="cinema-split-type" id="cinemaSplitType">
           <div class="cinema-name-left">
             <span class="cinema-name-hi">Hi, I am</span>
-            <h1 id="hero-heading" class="cinema-name-giant" data-text="AKSHAY">AKSHAY</h1>
+            <h1 id="hero-heading" class="cinema-name-giant" data-text="Akshay">Akshay</h1>
           </div>
           <div class="cinema-center-spacer" aria-hidden="true"></div>
           <div class="cinema-name-right">
@@ -5612,7 +5764,7 @@ body[data-theme="solar"] .footer-giant-wordmark {
             </div>
           </div>
 
-          <div class="cinema-scroll-cue" id="cinemaScrollCue">SCROLL DOWN TO REVEAL</div>
+          <div class="cinema-scroll-cue" id="cinemaScrollCue">SCROLL DOWN TO REVEAL &darr;</div>
           <div class="cinema-frame-counter" id="cinemaFrameCounter">FRAME: 000 / 240</div>
         </div>
       </section>
@@ -5646,6 +5798,20 @@ body[data-theme="solar"] .footer-giant-wordmark {
 
     <!-- Preserved Hero Operator Profile & Live SOC Telemetry HUD -->
     <section class="cinema-profile-strip" aria-label="Profile overview and telemetry">
+      <div class="container">
+        <div class="profile-util-bar" aria-label="Portfolio controls">
+          <button type="button" class="hud-pill-btn shell-btn" id="shellToggle" title="Open interactive terminal (Shortcut: `)">
+            <span>&gt;_ SHELL</span>
+          </button>
+          <button type="button" class="hud-pill-btn" id="themeToggle" title="Cycle HUD color theme (Obsidian / Cyan / Matrix / Red / Solar)">
+            <span id="themeLabel">HUD: OBSIDIAN</span>
+          </button>
+          <button type="button" class="hud-pill-btn fx-toggle" id="fxToggle" aria-pressed="true" title="Toggle animations and particle mesh">
+            <span class="fx-dot" aria-hidden="true"></span>
+            <span id="fxLabel">FX: ON</span>
+          </button>
+        </div>
+        </div>
       <div class="container cinema-profile-grid">
         <div class="hero-content">
           <div class="hero-status-pill">
@@ -9401,9 +9567,9 @@ body[data-theme="solar"] .footer-giant-wordmark {
     const raw = Math.min(1, Math.max(0, -rect.top / scrollable));
     const eased = 1 - Math.pow(1 - raw, 2.2);
 
-    const scale = 1.56 - eased * 0.56;
+    const scale = 1.88 - eased * 0.88;
     const shift = -64 * (1 - eased);
-    const opacity = Math.min(1, 0.14 + eased * 0.92);
+    const opacity = Math.min(1, Math.max(0, (eased - 0.25) / 0.6));
     heroStageEl.style.setProperty('--hero-scale', scale.toFixed(4));
     heroStageEl.style.setProperty('--hero-shift', shift.toFixed(1) + 'px');
     heroStageEl.style.setProperty('--hero-type-opacity', opacity.toFixed(3));
