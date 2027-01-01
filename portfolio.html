@@ -5815,23 +5815,32 @@ body .site-header .nav-link.is-active {
   -webkit-backface-visibility: hidden;
 }
 
-/* Position split "Akshay" and "G" symmetrically hugging both ears on exact same baseline */
+/* Position "Hi, I am Akshay G" together cleanly on the left side of the ear */
 .cinema-split-type {
-  align-items: end !important;
+  align-items: center !important;
 }
 .cinema-name-left {
   justify-self: end !important;
   text-align: right !important;
-  padding-right: 6px !important;
+  padding-right: clamp(8px, 1.2vw, 18px) !important;
+}
+.cinema-name-hi {
+  font-size: clamp(1.35rem, 2.3vw, 2.15rem) !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.015em !important;
+  margin-bottom: 6px !important;
+  color: rgba(255, 255, 255, 0.94) !important;
+}
+.cinema-name-giant {
+  font-size: clamp(2.8rem, 7.4vw, 6.6rem) !important;
+  white-space: nowrap;
 }
 .cinema-name-right {
-  justify-self: start !important;
-  text-align: left !important;
-  padding-left: 6px !important;
-  margin-left: 0 !important;
+  visibility: hidden;
+  pointer-events: none;
 }
 .cinema-center-spacer {
-  width: clamp(185px, 21vw, 275px) !important;
+  width: clamp(200px, 24vw, 310px) !important;
 }
 
   
@@ -5974,12 +5983,10 @@ body .site-header .nav-link.is-active {
         <div class="cinema-split-type" id="cinemaSplitType">
           <div class="cinema-name-left">
             <span class="cinema-name-hi">Hi, I am</span>
-            <h1 id="hero-heading" class="cinema-name-giant" data-text="Akshay">Akshay</h1>
+            <h1 id="hero-heading" class="cinema-name-giant" data-text="Akshay G">Akshay G</h1>
           </div>
           <div class="cinema-center-spacer" aria-hidden="true"></div>
-          <div class="cinema-name-right">
-            <span class="cinema-name-giant" aria-hidden="true">G</span>
-          </div>
+          <div class="cinema-name-right" aria-hidden="true"></div>
         </div>
 
         <!-- Bottom Overlay: Trust Badge, Value Prop, CTAs, Scroll Indicator & Frame Counter -->
